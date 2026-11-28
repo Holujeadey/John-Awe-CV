@@ -21,15 +21,20 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        if: hashFiles('requirements.txt') != ''
+        run: pip install -r requirements.txt
 
       - name: Copy the site files
         run: |
-          mkdir _site
+          mkdir -p _site
           cp index.html style.css cv.json _site/
 
       - name: Build the chatbot's answers
