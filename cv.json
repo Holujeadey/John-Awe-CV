@@ -1,50 +1,168 @@
 {
-  "name": "Alex Morgan",
-  "title": "Junior Data Analyst",
-  "location": "Manchester, UK",
-  "email": "alex.morgan.jobs@example.com",
-  "links": {
-    "GitHub": "https://github.com/alexmorgan",
-    "LinkedIn": "https://www.linkedin.com/in/alexmorgan"
+  "personal_information": {
+    "name": "JOHN JIDE AWE",
+    "email": "E-mail address",
+    "phone": "07823704012",
+    "linkedin": "LinkedIn URL",
+    "location": "Bolton, BL3 3LS"
   },
-  "summary": "Data analyst with two years' experience turning messy operational data into clear dashboards. Comfortable with SQL, Python and Power BI, and known for explaining numbers to non-technical teams.",
-  "skills": ["SQL", "Python", "pandas", "Power BI", "Excel", "Data cleaning", "Stakeholder communication", "Git"],
-  "experience": [
+  "professional_profile": "Results-driven Business Analyst with 7+ years of experience across sales operations, business development, and process improvement. Proven track record of translating complex data into strategic decisions, delivering 400% revenue growth through CRM analytics, gap analysis, and stakeholder engagement. Currently completing an MSc in Business Analytics at the University of Law Business School, Manchester, building structured capability in predictive analytics, data modelling, and business analysis methodology. Skilled in requirements gathering, as-is/to-be process mapping, KPI reporting, and Agile delivery environments. Open to Business Analyst, Data Analyst, and Operations Analyst roles across the UK (hybrid/remote).",
+  "education": [
     {
-      "role": "Data Analyst",
-      "company": "Northway Logistics",
-      "start": "2024-03",
-      "end": "present",
-      "bullets": [
-        "Built a Power BI dashboard tracking 40,000 weekly deliveries, used by 12 depot managers",
-        "Automated a weekly Excel report with Python, saving 6 hours of manual work per week",
-        "Cleaned and merged three legacy customer databases into one SQL table"
+      "institution": "University of Law Business School, Manchester",
+      "location": "Manchester, United Kingdom",
+      "degree": "MSc Business Analytics",
+      "start_date": "September 2025",
+      "end_date": "Present",
+      "key_modules": [
+        "Global Business Strategy",
+        "Data Analysis for Business",
+        "Data and Decision Making",
+        "Data Visualization"
       ]
     },
     {
-      "role": "Operations Assistant",
-      "company": "Brightside Retail",
-      "start": "2022-09",
-      "end": "2024-02",
-      "bullets": [
-        "Maintained stock records for 3 stores using Excel",
-        "Flagged recurring stock errors that cut write-offs by 15% over six months"
+      "institution": "Federal University of Agriculture, Abeokuta",
+      "location": "Abeokuta, Nigeria",
+      "degree": "B.Agric Plant Physiology and Crop Production",
+      "cgpa": "3.24/5.0",
+      "start_date": "September 2007",
+      "end_date": "January 2014",
+      "relevant_modules": [
+        "Applied Statistics for Agriculture",
+        "Entrepreneurial Studies",
+        "Principles of Agricultural Economics"
       ]
     }
   ],
-  "projects": [
+  "technical_and_professional_skills": {
+    "analytics_and_technical_skills": [
+      "Power BI",
+      "Excel",
+      "Tableau",
+      "Microsoft Suite",
+      "Google Suite",
+      "Data Visualization"
+    ],
+    "crm_and_business_tools": [
+      "Salesforce",
+      "HubSpot"
+    ],
+    "business_competencies": [
+      "Market Analysis",
+      "Sales Strategy & Execution",
+      "Client Retention & Satisfaction",
+      "Process Optimization",
+      "Territory Management",
+      "Supply Chain Performance"
+    ],
+    "core_strengths": [
+      "Agile",
+      "Adaptable",
+      "Data-Driven",
+      "Results-Oriented",
+      "Self-Motivated"
+    ]
+  },
+  "professional_experience": [
     {
-      "name": "AI CV Chatbot",
-      "description": "This site: a CV with a chatbot and a job-application agent, built with GitHub Pages, GitHub Actions and free models on OpenRouter.",
-      "tech": ["GitHub Pages", "GitHub Actions", "OpenRouter"],
-      "url": ""
+      "job_title": "Volunteer Manager",
+      "company": "Afrikindness",
+      "location": "United Kingdom",
+      "start_date": "December 2025",
+      "end_date": "Present",
+      "responsibilities": [
+        "Led end-to-end volunteer recruitment and onboarding for a remote workforce of 50+ volunteers, conducting requirements gathering with department heads to define role specifications, selection criteria, and training needs.",
+        "Conducted as-is/to-be review of volunteer engagement processes, identifying retention gaps and implementing a restructured recognition framework that improved team continuity.",
+        "Designed and maintained confidential HR databases to support performance management, headcount reporting, and compliance — applying data modelling principles to ensure clean, consistent records.",
+        "Managed stakeholder relationships across departments — facilitating communication between the CEO, executive board, and volunteer teams to align people strategy with organisational goals.",
+        "Developed and implemented HR policies aligned with safeguarding, data protection, and ethical best practice, using structured business analysis to identify policy gaps and define requirements"
+      ]
+    },
+    {
+      "job_title": "Operations Manager",
+      "company": "Nejo Farms Ltd.",
+      "location": "Abuja/Benin, Nigeria",
+      "start_date": "January 2023",
+      "end_date": "August 2025",
+      "responsibilities": [
+        "Managed end-to-end poultry farm operations, analysing production metrics to identify efficiency gaps and implement process improvements that enhanced supply chain performance",
+        "Conducted data analysis on feed conversion ratios and livestock health indicators, optimizing feed utilization strategies to maximize egg and meat yields while reducing input costs",
+        "Implemented analytics-based inventory forecasting system that reduced waste by monitoring stock levels, consumption patterns, and expiry dates to minimize operational losses",
+        "Developed performance dashboards tracking daily production outputs, enabling data-driven decision-making that improved resource allocation and operational planning"
+      ]
+    },
+    {
+      "job_title": "Territory Sales Manager",
+      "company": "Amo Byng Nigeria Limited",
+      "location": "Nigeria",
+      "start_date": "August 2019",
+      "end_date": "October 2022",
+      "responsibilities": [
+        "Delivered 400% growth in regional feed sales revenue — the highest territorial performance across the division — by conducting gap analysis on underperforming market segments and deploying targeted stakeholder engagement strategies across a three-state territory.",
+        "Exceeded regional growth targets for 12 consecutive quarters by using CRM analytics (Salesforce) to map the sales pipeline, forecast demand, and prioritise high-conversion opportunities within an Agile-style sprint review cycle.",
+        "Managed 100+ customer accounts using data-driven order fulfilment systems, achieving 95%+ on-time delivery and 85%+ retention through proactive stakeholder management and personalised engagement.",
+        "Conducted regular as-is/to-be reviews of territory coverage, identifying routing inefficiencies and reallocating resources to higher-yield segments — improving revenue and client satisfaction scores.",
+        "Produced competitive business analysis reports synthesising market intelligence, pricing trends, and customer purchase behaviour to inform quarterly strategy decisions."
+      ]
+    },
+    {
+      "job_title": "Regional Sales Specialist",
+      "company": "DSL Pharma Nig Ltd (Amo Group) – North Central Region",
+      "location": "Nigeria",
+      "start_date": "February 2019",
+      "end_date": "August 2019",
+      "responsibilities": [
+        "Expanded client base by 30% in six months through analytics-driven prospecting — applying gap analysis to identify underserved market segments and building a structured outreach pipeline using CRM data.",
+        "Mapped customer journey touchpoints and conducted requirements gathering with clients to personalise outreach and align product positioning to actual purchasing needs.",
+        "Tracked and reported KPIs including conversion rates, average order value, and customer acquisition costs — presenting structured findings to regional management to support territory planning decisions."
+      ]
+    },
+    {
+      "job_title": "Sales Executive",
+      "company": "Amo Farms Sieberer Hatchery Ltd (Amo Group) – Kaduna & Niger States",
+      "location": "Nigeria",
+      "start_date": "August 2018",
+      "end_date": "February 2019",
+      "responsibilities": [
+        "Achieved 25% growth in day-old chick sales by analysing customer purchase cycles and aligning marketing campaigns to seasonal demand patterns — applying process mapping to optimise campaign timing.",
+        "Reduced territory travel time by 20% by mapping customer locations against sales density data and redesigning coverage routes, applying as-is/to-be process thinking to field operations.",
+        "Leveraged CRM data to identify cross-selling and upselling opportunities, contributing to increased average order values and improved customer lifetime value."
+      ]
+    },
+    {
+      "job_title": "Farmers Satisfaction Representative",
+      "company": "natnudO Foods",
+      "location": "Nigeria",
+      "start_date": "February 2017",
+      "end_date": "August 2018",
+      "responsibilities": [
+        "Delivered 30+ field health clinics reaching 500+ farmers, using structured data collection to identify disease patterns and applying requirements gathering and root cause analysis to develop preventive health protocols.",
+        "Analysed farmer feedback and productivity data to design targeted advisory programmes, improving average farm yields and boosting repeat participation to 75%.",
+        "Produced monthly synthesis reports integrating field data, health trends, and farmer challenges — supporting product development decisions through evidence-based stakeholder insight."
+      ]
+    },
+    {
+      "job_title": "NHIS Desk Officer",
+      "company": "3 Armored Division Military Hospital",
+      "location": "Plateau State, Nigeria",
+      "start_date": "June 2015",
+      "end_date": "February 2017",
+      "responsibilities": [
+        "Grew NHIS enrolee base by 40% through strategic outreach initiatives — analysing demographic data to identify underserved populations and tailoring enrolment campaigns to address identified gaps",
+        "Streamlined patient enrolment process by redesigning data collection workflows using as-is/to-be process mapping, reducing registration time by 30% and significantly improving patient experience.",
+        "Maintained enrolment database and generated monthly KPI reports on enrolment trends, renewal rates, and demographic breakdowns — supporting evidence-based healthcare access planning and stakeholder decision-making.",
+        "Conducted requirements gathering with hospital administration, insurance providers, and patients to identify coverage gaps, resolve service delivery issues, and implement process improvements.",
+        "Managed cross-functional stakeholder relationships across hospital administration, insurance providers, and patient groups — translating operational data into actionable recommendations to improve service delivery efficiency"
+      ]
     }
   ],
-  "education": [
-    {
-      "qualification": "BSc Business Management",
-      "institution": "University of Salford",
-      "year": "2022"
-    }
-  ]
+  "certifications": [
+    "Technical Support Fundamentals – Google",
+    "Automate Your Workflow with Generative AI",
+    "Sales and CRM Overview – Salesforce",
+    "Interact with Dashboards and Reports",
+    "BCG – Introduction to Data for Decision Makers Job Simulation"
+  ],
+  "references": "References available upon request"
 }
